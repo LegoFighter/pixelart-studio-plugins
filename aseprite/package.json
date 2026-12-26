@@ -1,0 +1,18 @@
+{
+  "name": "pixelart-studio",
+  "displayName": "pixelart.studio",
+  "description": "The sprites your AI draws on pixelart.studio, open in Aseprite with one click: File > pixelart.studio...",
+  "version": "2.0.0",
+  "author": {
+    "name": "pixelart.studio",
+    "url": "https://pixelart.studio/aseprite"
+  },
+  "publisher": "pixelart-studio",
+  "license": "Unlicense",
+  "categories": ["Scripts"],
+  "contributes": {
+    "scripts": [
+      { "path": "./main.lua" }
+    ]
+  }
+}

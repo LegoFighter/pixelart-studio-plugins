@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+# (Godot's library takes the ZIP of this repository: only the plugin goes into a project)
+/**        export-ignore
+/addons    !export-ignore
+/addons/** !export-ignore

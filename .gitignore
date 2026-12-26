@@ -1,0 +1,9 @@
+# Godot
+.godot/
+.import/
+*.uid
+*.import
+# systems
+.DS_Store
+Thumbs.db
+*.aseprite-extension
